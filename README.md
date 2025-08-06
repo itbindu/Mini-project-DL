@@ -23,10 +23,10 @@
 ## 📂 Dataset Links
 
 - **CBIS-DDSM** (Curated Breast Imaging Subset of DDSM):  
-  [https://wiki.cancerimagingarchive.net/display/Public/CBIS-DDSM](https://wiki.cancerimagingarchive.net/display/Public/CBIS-DDSM)
+  [https://www.kaggle.com/datasets/awsaf49/cbis-ddsm-breast-cancer-image-dataset](https://www.kaggle.com/datasets/awsaf49/cbis-ddsm-breast-cancer-image-dataset)
 
 - **MIAS Dataset** (Mammographic Image Analysis Society):  
-  [http://peipa.essex.ac.uk/info/mias.html](http://peipa.essex.ac.uk/info/mias.html)
+  [https://www.kaggle.com/datasets/orvile/mias-dataset](https://www.kaggle.com/datasets/orvile/mias-dataset)
 
 ---
 
@@ -63,16 +63,10 @@
 
 ## 📚 References & Research Papers
 
-1. **Rayees Ahmad Dar et al.**, *Breast cancer detection using deep learning: Datasets, methods, and challenges ahead*, Computers in Biology and Medicine, 2022. [https://doi.org/10.1016/j.compbiomed.2022.106073](https://doi.org/10.1016/j.compbiomed.2022.106073)
+1. **ScienceDirect** – *Breast cancer detection using deep learning: Datasets, methods, and challenges ahead*  
+   [https://www.sciencedirect.com/science/article/abs/pii/S0010482522007818](https://www.sciencedirect.com/science/article/abs/pii/S0010482522007818)
 
-2. **Jon Donnelly et al.**, *AsymMirai: interpretable mammography-based deep learning model*, Radiology, 2024.
-
-3. **Lulu Wang**, *Mammography with deep learning for breast cancer detection*, Frontiers in Oncology, 2024.
-
-4. **Iqra Nissar et al.**, *MOB-CBAM: A dual-channel attention model for molecular subtypes prediction*, Computer Methods and Programs in Biomedicine, 2024.
-
-5. **Jawad Ahmad et al.**, *Deep learning empowered breast cancer diagnosis*, PLOS ONE, 2024.
-
-6. **Marouene Chaieb et al.**, *Deep learning-driven prediction for enhanced breast cancer detection*, Computers in Biology and Medicine, 2024.
+2. **SpringerLink** – *Breast Cancer Detection Using CNN on Mammogram Images*  
+   [https://link.springer.com/chapter/10.1007/978-3-030-37218-7_80](https://link.springer.com/chapter/10.1007/978-3-030-37218-7_80)
 
 ---
